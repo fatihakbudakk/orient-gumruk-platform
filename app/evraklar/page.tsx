@@ -1,0 +1,2 @@
+import Sidebar from '@/components/Sidebar';
+export default function Evraklar(){return <div className="layout"><Sidebar/><main className="main"><h1>Evrak Arşivi</h1><div className="features"><div className="feature"><h3>IM-2026-1842</h3><p className="muted">Fatura.pdf · PackingList.pdf · Konşimento.pdf</p><button className="btn">İndir</button></div><div className="feature"><h3>EX-2026-0771</h3><p className="muted">Beyanname.pdf · ATR.pdf · Kapanış.pdf</p><button className="btn">İndir</button></div></div></main></div>}
